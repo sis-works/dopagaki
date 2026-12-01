@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<!-- ホーム画面のアイコン。四隅まで赤で塗り、顔は中央80%に収める（丸く切られても欠けない） -->
+<defs>
+<radialGradient id="bg" cx="50%" cy="55%" r="70%"><stop offset="0" stop-color="#ff7890"/><stop offset=".45" stop-color="#e3143c"/><stop offset="1" stop-color="#7a0820"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3ff3ff" stop-opacity=".55"/><stop offset="1" stop-color="#3ff3ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<g transform="translate(256 280)" fill="#b50a2e" opacity=".5">
+<path d="M0 0L400 0L380 124Z"/><path d="M0 0L324 235L235 324Z"/><path d="M0 0L124 380L-124 380Z"/><path d="M0 0L-235 324L-324 235Z"/><path d="M0 0L-380 124L-400 0Z"/><path d="M0 0L-380 -124L-324 -235Z"/><path d="M0 0L-235 -324L-124 -380Z"/><path d="M0 0L0 -400L124 -380Z"/><path d="M0 0L235 -324L324 -235Z"/>
+</g>
+<circle cx="256" cy="340" r="190" fill="url(#gl)"/>
+<g transform="translate(256 262) scale(8.2) translate(-30 -30)" stroke-linejoin="round">
+<circle cx="30" cy="30" r="19" fill="#ffd3b3" stroke="#1d0710" stroke-width="1.6"/>
+<ellipse cx="30" cy="42" rx="13" ry="6" fill="#3ff3ff" opacity=".45"/>
+<path d="M11 28Q12 9 30 9Q49 9 49 28Q44 18 36 19Q30 14 22 20Q15 20 11 28Z" fill="#1d0710" stroke="#1d0710" stroke-width="1.6"/>
+<g fill="none" stroke="#1d0710" stroke-width="1.5" stroke-linecap="round"><path d="M18 30a5 5 0 0 1 10 0a4 4 0 0 1-8 0a3 3 0 0 1 6 0a2 2 0 0 1-4 0"/><path d="M32 30a5 5 0 0 1 10 0a4 4 0 0 1-8 0a3 3 0 0 1 6 0a2 2 0 0 1-4 0"/></g>
+<circle cx="16" cy="37" r="3" fill="#ff7a9a" opacity=".8"/><circle cx="44" cy="37" r="3" fill="#ff7a9a" opacity=".8"/>
+<path d="M24 40Q30 47 36 40Z" fill="#8a0a26" stroke="#1d0710" stroke-width="1.4"/>
+</g>
+</svg>
