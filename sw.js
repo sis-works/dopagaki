@@ -2,7 +2,7 @@
    方針: 先に端末に残した版をすぐ出し、裏でネットから新しい版を取って入れ替えておく。
    そのため、更新を push したあとは「1回開いて、もう1回開き直す」と新しい版になる。
    ファイルを足したり名前を変えたりしたときは、FILES と VERSION を直す。 */
-const VERSION = 'dopagaki-v1';
+const VERSION = 'dopagaki-v2';
 const FILES = ['./', 'index.html', 'style.css', 'game.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
